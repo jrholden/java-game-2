@@ -1,0 +1,30 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.hhnet</groupId>
+  <artifactId>game-engine-v2</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <name>GameEngineV2</name>
+  <url>https://holdensolutions.net</url>
+
+  <modules>
+    <module>engine</module>
+    <module>core</module>
+    <module>ecs</module>
+    <module>assets</module>
+    <module>audio</module>
+    <module>render-awt</module>
+    <module>demo</module>
+  </modules>
+  <properties>
+    <maven.compiler.release>24</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <junit.jupiter.version>5.10.2</junit.jupiter.version>
+    <shade.plugin.version>3.5.3</shade.plugin.version>
+    <maven.compiler.source>24</maven.compiler.source>
+    <maven.compiler.target>24</maven.compiler.target>
+  </properties>
+
+
+</project>

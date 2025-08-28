@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="75986bf4-3714-4e92-8462-8be673221a1f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/audio/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo/dependency-reduced-pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ecs/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/engine/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/assets/Assets$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/assets/Assets.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/audio/Audio.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/EngineContext.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/EventBus.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/Game.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/GameLoop$Updater.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/GameLoop.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/ImageHandler.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/Input.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/Renderer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/Scene.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/core/SceneManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/demo/Controls.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/demo/Main$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/demo/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/demo/PlayScene.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/ecs/Component.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/ecs/Entity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/ecs/SystemBase.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/ecs/World.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/render/awt/AwtInput.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/GameEngineV2/org/hhnet/engine/render/awt/AwtRenderer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/render-awt/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/assets/Assets.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/audio/Audio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/EngineContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/EventBus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/GameLoop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/ImageHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/Input.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/Renderer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/Scene.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/core/SceneManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/demo/Controls.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/demo/DemoRenderSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/demo/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/demo/PlayScene.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/demo/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/Component.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/ComponentStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/Entity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/MovementSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/SpriteRect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/SystemBase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/Transform.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/Velocity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/ecs/World.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/render/awt/AwtInput.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/hhnet/engine/render/awt/AwtRenderer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/hhnet/AppTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="31sSlKPnFN9taLReLTniaJVn5zH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Application.App.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Demo (AWT).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;Application.core.executor&quot;: &quot;Run&quot;,
+    &quot;Application.java.executor&quot;: &quot;Run&quot;,
+    &quot;JAR Application.demo-1.0.0.jar.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AppTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Demo (AWT).executor&quot;: &quot;Run&quot;,
+    &quot;Maven.game-engine-v2 [clean,compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.game-engine-v2 [clean,package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.game-engine-v2 [install,--projects...].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.hhnet.engine.demo.Main" />
+      <module name="GameEngineV2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.hhnet.engine.demo.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AppTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="GameEngineV2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.hhnet.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.hhnet" />
+      <option name="MAIN_CLASS_NAME" value="org.hhnet.AppTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="game-engine-v2 [clean,compile]" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="clean" />
+                <option value="compile" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Application.Main" />
+      <item itemvalue="JUnit.AppTest" />
+      <item itemvalue="Maven.game-engine-v2 [clean,compile]" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+        <item itemvalue="JUnit.AppTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.23774.435" />
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-IU-251.23774.435" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="75986bf4-3714-4e92-8462-8be673221a1f" name="Changes" comment="" />
+      <created>1756311438764</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756311438764</updated>
+      <workItem from="1756311439739" duration="14061000" />
+      <workItem from="1756328555030" duration="2151000" />
+      <workItem from="1756387311357" duration="17213000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
