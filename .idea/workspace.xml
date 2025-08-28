@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="75986bf4-3714-4e92-8462-8be673221a1f" name="Changes" comment="Initial game engine with basic demo" />
+    <list default="true" id="75986bf4-3714-4e92-8462-8be673221a1f" name="Changes" comment="Initial game engine with basic demo">
+      <changelist_data name="jholden" email="jholden.hhnet@gmail.com" automatic="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -19,7 +21,22 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="jholden &lt;jholden.hhnet@gmail.com&gt;" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SIGN_OFF_COMMIT" value="true" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jrholden/java-game-2.git",
+    "accountId": "4639ece4-1072-405c-857d-bd364d1fd285"
+  }
+}]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
@@ -56,7 +73,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
+    "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
@@ -152,7 +169,7 @@
       <updated>1756311438764</updated>
       <workItem from="1756311439739" duration="14061000" />
       <workItem from="1756328555030" duration="2151000" />
-      <workItem from="1756387311357" duration="17815000" />
+      <workItem from="1756387311357" duration="18237000" />
     </task>
     <task id="LOCAL-00001" summary="Initial game engine with basic demo">
       <option name="closed" value="true" />
@@ -162,7 +179,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756409003795</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Initial game engine with basic demo">
+      <option name="closed" value="true" />
+      <created>1756409170748</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1756409170748</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
